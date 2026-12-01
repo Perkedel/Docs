@@ -382,6 +382,49 @@
       - Your eyes are not wrong, it's 1 to 1 Boykisser!
       - White fur
 
+## Nine2Five Konbini Group
+
+- Gina Woods
+  - 6⭐
+  - Female
+  - Thyren: 🦝
+  - Heart Organ
+    - 1🫀
+    - Lazy
+    - Brave
+  - Prompt
+    - Form
+      - Default
+        - sweater
+        - top sleeve stops around uppermost chest instead
+        - but got arm sleeves stitched next by for
+      - Body spec
+        - typical gray color
+    - Extra
+      - Also plagiarize, ... actually claim that it's inspired from https://bunnyheartbeats.itch.io/heartbeat-simulator if anyone ask.
+        - Since we cannot deer / `Dahlia`, just tell them we already have Noelle Deltarune.
+      - GF of Danny, which when you start her patch story, you are invited to her marriage wedding party!
+      - Yes, Wife now.
+      - These two are actually test character for an experiment paywall slop game
+        - Payslop Cardiophilia Steth Sim HTML5
+- Danny Locket
+  - 6⭐
+  - Male
+  - Thyren: 🦊
+  - Heart Organ
+    - 1🫀
+    - Lazy
+    - Coward
+  - Prompts
+    - Form
+      - Default
+    - Body spec
+      - White fox with slight tint of green tea matcha
+      - little bit more matcha accent
+    - Extra
+      - Plagiarize, I mean inspire the https://bunnyheartbeats.itch.io/heartbeat-simulator
+        - Since we cannot `Lub`, just tell them to learn about macOS `sosumi`.
+
 ## Company notes
 
 - You maybe provided Reference Boards through DM.
