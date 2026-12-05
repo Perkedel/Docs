@@ -29,5 +29,34 @@
 - Wow congrats to them. DNB I pressume?
 - No, Huachiangbei.
 - Oh. .. apologies again, sir, that's all high we could, 64 GB 12000 Mt/s. and it's just gone higher all of the sudden just yesterday btw. now is IDR 34 M
+- Once all 10, a store clerk lady shout you must escape and shockwave shoot you into a portal leading to ITC Cempaka Mas.
+- You made it, but then the girl got shot by a corporate agent.
+- Then that phone accessories tenant saw and take out gun but got headshot too.
+- thankfully stopped. Suprisingly, many store tenants had guns, and here come the Harco's management.
+- Bang bang both hands
+- how? I thought none of us allowed to have guns in Indonesia?
+- Foolish. I own the police!
+- Son of a
+- another security smack with back of gun.
+- Lemme check. Nobody here is pursuing another customer. Turns out those are Overseers, and since you are going to hurt them, I assume you must be from one of the AI corp, correct?
+- What's wrong with that?
+- another gunned bystander tenant. I knew if!
+- Management pull stand up. Cuff the legs
+- You're under arrest. boys, take him down
+- Yes sir
+- And as for these folks, resurrect them
+- Sir yes sir. Sir, the girl successfully resurrected
+- victim girl stood up again. Sir, what did I miss?
+- Nothing missed.
+- This work shall not be interupted. Continue your job. For the folks.
+- For the folks! then all resume work like nothing happened.
+- The clerk had telepathied instruction to go to a tenant at top floor.
+- Arrived. another Laptop workshop
+- He got RAM and SSD. okeh pls upgrade this Framework and Van Elektronische mini box PC.
+- done.
+- leave. Passes by gun shop. He got Beretta. Suprised, a real gun shop, not airsoft.
+- Being teased to buy. But you already have weapons better than any of those.
+- Well, then you might wanna collect this Beretta. You'll regret if you skip, for just 30M, huge deal! I have QRIS, Transfer, Bitcoin, Ethereum?
+- kdndjeidi
 
 ## Begin
