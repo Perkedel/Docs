@@ -2,7 +2,7 @@
 
 ## Rough
 
-- Delta & Esix together.
+- Delta & Esix together. don't forget Eseven, Esix's wife.
 - First, message. We must secure politics with PC Building workshops for rally against Big corp scalping.
 - Informant found prophecy that there will be repeat history of AI corp scalping like it did in 2026.
 - Message must be delivered in person, no cyber allowed, encrypted only.
