@@ -2,7 +2,7 @@
 
 ## Rough
 
-- Delta & Esix together. don't forget Eseven, Esix's wife.
+- Delta & Esix together. don't forget Eseven / Hexarade, Esix's wife.
 - First, message. We must secure politics with PC Building workshops for rally against Big corp scalping.
 - Informant found prophecy that there will be repeat history of AI corp scalping like it did in 2026.
 - Message must be delivered in person, no cyber allowed, encrypted only.
@@ -57,6 +57,8 @@
 - leave. Passes by gun shop. He got Beretta. Suprised, a real gun shop, not airsoft.
 - Being teased to buy. But you already have weapons better than any of those.
 - Well, then you might wanna collect this Beretta. You'll regret if you skip, for just 30M, huge deal! I have QRIS, Transfer, Bitcoin, Ethereum?
+- while upgrading RAM, back to Harco. The interrogator is a used-laptops shop owner. locked inside middle of the tenant between the laptops
+- the bad agent is honest. So he only gets lighter punishment, thrown to Dasandim and judged there for attempted murder. case closed. horray
 - kdndjeidi
 
 ## Begin

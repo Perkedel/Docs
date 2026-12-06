@@ -1,0 +1,43 @@
+# Reverse Bidding
+
+## Rough
+
+- Inverse of typical bid
+- The seller instead bid who will get to sell their item to this one customer looking for things.
+- Imagine the customer is looking for this laptop. It's abundant, and competitors all had stocks.
+- Terms
+  - Seller must indeed have the item model about it
+  - Customer as always has to have the money to pay the last win all.
+  - Customer must commit if they are indeed wanted to have the item.
+  - Once started, Customer is forbidden to cancel nor refund. 
+  - And seller also cannot revoke their own winning, otherwise the auction resumes and this seller banned for the next defined sessions or permanently.
+  - Seller must ensure item turns on and usable before entering contested item model to auction. If they fail to prepare this, they can be banned too!
+- Customer wants cheapest, so it's your challenge to win that customer.
+- Price starts at Base price + maybe 200% of it.
+- It goes down. Raise plank to bid
+- Next bidding will price it down by 10 or some. This cheapening reduces interest, leaving only few contestants who's desperate the most getting rid of the laptop model, even had to be sold too cheap.
+- Win condition!
+  - It's the last bidder who bid and caused the bonus price going zero, leaving only its original base price
+  - timeout, then the price with the current bonus settles.
+- Payment & aftermath!
+  - Customer pays the price and the final bonus amount to the seller.
+  - Test the item if it's on and can be ultimately useful first.
+- Error
+  - If seller is ultimately unable to get the item works, the auction cancels the win & resumes for another seller.
+    - start again maybe from progress 25% left.
+    - Until the next winner is settled to above condition.
+  - If customer money suddenly lost or suspended right in time of having to pay, resolve!
+    - The winning seller must be compensated, give the item to customer anyway. The auction covers the seller.
+    - now the customer owes big of that final price and bonus to the auction. Plus the fine.
+- Aftermath terms
+  - Customer cannot backsell the won item for the next 12 days
+  - (optional) Forbidden to downspec and then backsell
+- Special randomer
+  - This is to build centralized item shop of that mall
+  - The customer is the mall itself.
+  - And those seller that win, will get their item sold under the mall
+  - with huge bonus modal awarded to the seller useful to improve their tenant.
+  - Another bonus when
+    - 500% sold by 1 day
+    - 200% sold by 1 week
+    - etc.
