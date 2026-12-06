@@ -41,3 +41,8 @@
     - 500% sold by 1 day
     - 200% sold by 1 week
     - etc.
+  - Recontest!
+    - The mall can also become your competition seller!
+    - So you all has to restore the item as good as possible
+    - Fight against other sellers & the mall itself.
+    - If you win, then the item will be replaced with yours, and the original returned to original previous winning seller
