@@ -138,6 +138,12 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
   - Marketing
   - Housekeeping
     - AI-scramblers & poisoning with Duo [Nightshade](https://nightshade.cs.uchicago.edu/whatis.html)-[Glaze](https://glaze.cs.uchicago.edu) **(INCLUDED)**
+- Embargo! Are you still nervous of putting something into commits? We got options!
+  - Image Project files
+    - e.g., since Image Project file poisoning isn't available yet
+  - Maximum Expiry
+    - in 5 years per initial launch!
+    - Negotiatable extension
 - Moar Flexibility!!
   - Wished for more flexible options? **WE GOT YOU!**
   - Bespoke packages & options at your leisure
