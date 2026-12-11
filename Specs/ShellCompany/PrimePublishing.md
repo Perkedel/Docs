@@ -8,6 +8,7 @@ Hey, Developers! So you made software, but then
 - Wanted to experience **what it feels like basically to publish on Application Stores**, but hated its complexity?
 - Paranoia with trusting another **publishing company that they'd double-cross you again**? Yikes, talking at you, Mr. XYZ from Country-name..
 - Trauma of **previous working space that's toxic** & does not care about you as a human (and similar sentience) being?
+- Tired of all **shenanigans of other Publishing surprise fees & what have you**?
 <!--- And especially, wished to publish under Perkedel Technologies but **had objection with paywall restrictions, assets royalty-freeness, and other over-philosophical sentiments**?-->
 - Wanted to **be famous** basically?
 
