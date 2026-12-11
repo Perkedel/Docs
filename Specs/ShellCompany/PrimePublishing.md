@@ -25,8 +25,7 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
     - Save Type = Local-first
     - Flexible Paywall
       - GRATIS
-      - Paid
-    
+      - Paid with Tiered Happiness Boost despite!
   - ~~Live Service~~.
     - Save Type = Gacha
     - Minimum 5 years or service
@@ -34,8 +33,26 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
   - Customize, or wanted more customization? Check below!
     - Great deal of options for happier customers & you!
       - Open Source Codes
-      - AI-Poisoning Included, ensured done before even touching into commits & pushed
+      - **AI-Poisoning Included**, ensured done before even touching into commits & pushed. Currently available for
+        - Image Texture files, Powered by Nightshade-Glaze from University of Chicago
+        - 3D Mesh Coming Soon
+        - Audio file coming soon
+        - Custom In-house coming soon
+    - Amazing payouts & finance
       - Hefty shares for you, with negotiatable ratio!
+      - **Free to Join**
+      - Discounts everywhere!!
+        - Initial bonus
+        - Paid for bonus
+        - Ongoing bonus
+    - Flexible Protections & Leniency
+      - Proprietary assets option available!
+      - Leniency within, available to boost customer happiness despite! Comes with multiple choice
+        - Allow Commercial Use
+        - Allow Derivatives
+        - Allow NSFW
+        - More customized terms available, + Bespoke too!
+        - Select as desired, as your comfort.
 - Financing. Great deal on how you'd receive your payment
   - Starting from 70/30 for You/Us.
   - **Negotiatable Shares!**
@@ -47,6 +64,7 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
       - **Not yet available**
     - Affordable, **Customer Happy (+1)**. e.g. Maximum Costs 5 Pts.
     - Niche. e.g. Maximum Costs 15 Pts.
+    - I am Rich. Flexible Pricing, one discussion away.
   - **Free Contracts**. Join us for 0 Pts., **absolutely free**, no surprise initial fee (Tanpa bayar DP / Muka)!
     - You only have to pay other upfront fee such as publishing platforms
   - Only paid when you actually success, and hence that's how we got paid.
