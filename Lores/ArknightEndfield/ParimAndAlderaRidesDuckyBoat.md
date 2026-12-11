@@ -38,7 +38,7 @@ Parim: And.. I am impatient to try your concoction once you got it all. Because 
 
 Aldera: ...
 
-Parim: Currently we have imported serveral fruit kinds of drinks, the direct extract one. Unfortunately, as I've surveyed, many people still prefer extra sugared ones. Of course, we have to analyze their physiology, including me, why I taste this kind of fruit if no sugar, bland, right.
+Parim: Currently we have imported serveral fruit kinds of drinks, the direct extract one. Unfortunately, as I've surveyed, many people still prefer extra sugared ones. Of course, we have to analyze their physiology, including me, why I taste this kind of fruit if no sugar, bland, right?.
 
 .
 
