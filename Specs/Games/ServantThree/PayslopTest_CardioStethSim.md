@@ -20,3 +20,8 @@
   - Because this is just experiment!
 - Manipulate mesh mixin
   - for visible heartbeat
+- Features 2 characters from Nine2Five faction
+  - Gina Woods
+  - Danny Locket
+  - see [main Character list](/Specs/Games/sANDcardiophile-Characters.md)!
+    - All available
