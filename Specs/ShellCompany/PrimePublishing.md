@@ -49,6 +49,14 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
         - NSFW Allowed! **Customer Happy (+1)**
         - Official assets are GRATIS-tis! **Customer Happy (+2)**
           - Selected license can still be applied, e.g. becoming Freeware (Proprietary Gratis)
+        - Exclusive Permission Asking Available! **Customer Happy (+1)**
+          - Ala Rolls-Royce ask permission to reuse color
+          - `Ms. AAA, can I use OC this for FNF mods?`
+          - Easy Contact!
+            - Provided for you.
+            - No need exposing personal DM address.
+              - Using Business Inquiry box, or Volunteered staff of Enviato.
+            - With quickest possible negotiation request handover from customer to developer.
   - Source Code
     - Open Source **(BEST & RECOMMENDED)**, **Customer Happy (+5)**. GNU GPL v3
       - Proprietary SDKs are ignored
@@ -93,6 +101,8 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
   - Musicians
     - MIDI
   - Marketing
+  - Housekeeping
+    - AI-scramblers & poisoning with Duo [Nightshade](https://nightshade.cs.uchicago.edu/whatis.html)-[Glaze](https://glaze.cs.uchicago.edu) **(INCLUDED)**
 - Moar Flexibility!!
   - Wished for more flexible options? **WE GOT YOU!**
   - Bespoke packages & options at your leisure
