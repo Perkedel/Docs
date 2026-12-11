@@ -35,7 +35,7 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
     - Great deal of options for happier customers & you!
       - Open Source Codes
       - AI-Poisoning Included, ensured done before even touching into commits & pushed
-      - Hefty Share for you, with negotiatable ratio!
+      - Hefty shares for you, with negotiatable ratio!
 - Financing. Great deal on how you'd receive your payment
   - Starting from 70/30 for You/Us.
   - **Negotiatable Shares!**
