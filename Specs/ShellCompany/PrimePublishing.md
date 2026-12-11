@@ -141,6 +141,8 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
 - Embargo! Are you still nervous of putting something into commits? We got options!
   - Asset Project files
     - e.g., since custom file poisoning isn't available yet
+    - Complete `.gitignore` lines as you wished
+    - Secure permission & negotiation chat for customers wishing for more advanced fan arts & hoarding
   - Maximum Expiry
     - in 5 years per initial launch!
     - Negotiatable extension
