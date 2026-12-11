@@ -128,7 +128,8 @@ Oh, almost forgot! You must make sure beforehand that you guys are
   - Minimum 18 Years old, or age that's biologically defined mature by your realm.
   - Being
     - Only accept natural meat atm.
-    - Intelligent Constructs and Robots, LLM, cannot join the team.
+    - Intelligent Constructs kinds are restricted
+      - LLM's are forbidden
 - Medical
   - Mental condition minimum 80+, i.e.
     - Full awareness
