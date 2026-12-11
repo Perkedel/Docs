@@ -35,6 +35,7 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
       - Open Source Codes
       - **AI-Poisoning Included**, ensured done before even touching into commits & pushed. Currently available for
         - Image Texture files, Powered by Nightshade-Glaze from University of Chicago
+        - Image Projects coming soon.
         - 3D Mesh Coming Soon
         - Audio file coming soon
         - Custom In-house coming soon
