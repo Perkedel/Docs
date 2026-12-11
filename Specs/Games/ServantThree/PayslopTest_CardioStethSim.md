@@ -25,3 +25,7 @@
   - Danny Locket
   - see [main Character list](/Specs/Games/sANDcardiophile-Characters.md)!
     - All available
+- Animation!!
+  - Hybrid! Based on Clips, but then further manipulated for immersive play
+  - shape key visible heartbeat
+  - movement collision
