@@ -138,10 +138,15 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
   - Marketing
   - Housekeeping
     - AI-scramblers & poisoning with Duo [Nightshade](https://nightshade.cs.uchicago.edu/whatis.html)-[Glaze](https://glaze.cs.uchicago.edu) **(INCLUDED)**
+    - Encrypt selected Project files on-the-fly with [VeraCrypt](https://veracrypt.io/) **(INCLUDED)**
+      - in case you're afraid they're gonna be shoved into LLM training
+      - With Maximum expiry according to below Embargo section
+      - Passwords managed by Enviato using the best security practices.
 - Embargo! Are you still nervous of putting something into commits? We got options!
   - Asset Project files
     - e.g., since custom file poisoning isn't available yet
     - Complete `.gitignore` lines as you wished
+    - Original Files committed, **But encrypted with VeraCrypt** on the fly.
     - Secure permission & negotiation chat for customers wishing for more advanced fan arts & hoarding
   - Maximum Expiry
     - in 5 years per initial launch!
