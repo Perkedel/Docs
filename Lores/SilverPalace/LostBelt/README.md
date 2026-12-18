@@ -40,3 +40,8 @@ A man of a family of royal from universe beyond, lost his only belt! You could j
 - Ugh! What now?
 - Sorry, I cannot change dad behaviour to never borrow in 1st place either.
 - I wish he had been resourceful! Can't anyone here think of a solution to stop this from ever happening again?!
+- ..
+- I have made divination. The belt fell into the basement.
+- But of course, detective. You still have to connect the dots
+- The people here are smart & curious. They insist on making sense of things. And that's where you'll always shine, no matter how much spoiled is the finding.
+- So great luck, you can do this.
