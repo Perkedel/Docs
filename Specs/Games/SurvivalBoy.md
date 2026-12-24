@@ -1,0 +1,3 @@
+# Survival Boy
+
+Survival Boy, a lifeless MMORPG by Perkedel. Inspired from Little Nightmares where you wear this light yellow raincoat. Survive through the world where noone help you but provide raw things. Enslave or befriend stranded bystander you encounter through your life. Craft stuffs out of material you found. Stay or Nomaden. War with other account. You dead, account gone. Reinitiate to start over from scratch. Start as boss, join or dispute with other bosses. They can be AI, or simply non-AI
