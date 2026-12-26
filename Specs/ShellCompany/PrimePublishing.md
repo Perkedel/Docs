@@ -100,6 +100,7 @@ By joining Enviato Prime Publishing Program, you will have lots of benefits, fle
       - This is automatically selected only when the SDK disqualifies eligibility to become `GNU GPL v3`.
     - ~~Proprietary~~. Custom License EULA
       - **Unavailable**
+      - Contact us for negotiation!
 - Platform. Broad publishing targets for best trust, brags & clout
   - Steam **(BEST & RECOMMENDED)**. Windows, Linux Native. **Requires 100 Pts.**.
     - **Paid For by us**! Limited Seat only! Join immediately, before ran out!
