@@ -8,7 +8,7 @@ Lukro Gibb: Tch.., Trust me these are just a Blips of Trance, like possesed. Ser
 
 .
 
-Lukro: I don't buy it anymore! You think God is stupid?! No no no, you're literally selling snake oil to us, fuck you. If there is interception, He would've known and encrypt it on demand just like giving a fucking Complicated automated CTSS, even we don't use a fucking trance language bs shit like that. Duh!!.. HE ALREADY SAVED IT BEFORE WE SAID IT!
+Lukro: I don't buy it anymore! You think God is stupid?! No no no, you're literally selling snake oil to us, fuck you. If there is interception, He would've known and encrypt it on demand just like giving a fucking complicated automated CTSS, even we don't use a fucking trance language bs shit like that. Duh!!.. HE ALREADY SAVED IT BEFORE WE SAID IT!
 
 ## End
 
