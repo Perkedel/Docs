@@ -94,6 +94,8 @@ screen whites!!
 
 ## New Update
 
+You have encountered this deer thyren girl here.
+
 Lalalili: I am bored. If only there is a gift..
 
 DaNeBeau: (ptt) I found the most compatible gift for this villager, Endministrator. Try this one, lemme teleprotocol it one sec, (rel) (Arts)
@@ -104,7 +106,7 @@ You took the gift.
 
 Endministrator: Ahem. I think I have one just for you, (offer)?
 
-Lalalili: (imstant take) 😍😍😍😍😍 WAAAAAH!!!
+Lalalili: (instant take) 😍😍😍😍😍 WAAAAAH!!!
 
 Her chest pops a virtual cartoon heart and beats virgorously 230 BPM, mirroring the actual inside, baboom baboom
 
