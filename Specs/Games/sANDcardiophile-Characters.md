@@ -4,9 +4,9 @@
 
 - Gacha
   - Rarity
-    - 4⭐
-    - 5⭐
-    - 6⭐
+    - 4⭐ `B`
+    - 5⭐ `A`
+    - 6⭐ `S`
   - Availability
     - Typical. Gacha on Typical channels, Lower rarity losses, or 50/50 losses
     - Limited. Only available when banner of them is on air
@@ -424,6 +424,58 @@
     - Extra
       - Plagiarize, I mean inspire the https://bunnyheartbeats.itch.io/heartbeat-simulator
         - Since we cannot `Lub`, just tell them to learn about macOS `sosumi`.
+
+## Pandora's Faults (Vaults)
+
+Made up humans & thyrens, from one and only, Parim Pandora of North Cartesian.  
+Also known as: Pandora's Vault (bigger than `box`), Retakan Pandora (as in `💔,🧱&🔨&🚫❗`)
+
+- Lalalili
+  - 5⭐
+  - Female
+  - Thyren: 🦌
+  - Heart Organ
+    - 1🫀 🔗 💓🔊 Visual Cartoon
+    - Active
+    - Brave
+  - Prompts
+    - Form
+    - Body Specs
+    - Extra
+- Munggah Maten (lit. Death Riser)
+  - 6⭐ Limited
+  - Female
+  - Vampire
+  - Heart Organ
+    - 4🫀
+    - Lazy
+    - Coward
+  - Prompts
+    - Form
+      - 
+    - Body Spec
+    - Extra
+      - Graveyard master
+      - teaches subordinates how to catch suicides from all dimensions and seamlessly undo the suicide
+      - capable of preventing them from going to hell because of it.
+- Mudun Awan (lit. Down from the Day)
+  - 6⭐ 🔗 `Munggah Maten`
+    - Win `Munggah Maten` or either and get these both twins **Gratis**
+  - Female
+  - Vampire
+  - Heart Organ
+    - 4🫀
+    - Active
+    - Brave
+  - Prompts
+    - Form
+    - Body Spec
+    - Extra
+      - Likes to sky dive without parachute.
+      - More dangerous more exciting to her
+      - Because she is into adrenaline thrills.
+      - Impact from height activates exclusive special of surround shock in her vicinity.
+  
 
 ## Company notes
 
