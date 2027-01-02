@@ -475,7 +475,33 @@ Also known as: Pandora's Vault (bigger than `box`), Retakan Pandora (as in `💔
       - More dangerous more exciting to her
       - Because she is into adrenaline thrills.
       - Impact from height activates exclusive special of surround shock in her vicinity.
-  
+
+## Artsforming Community
+
+Basically heroes who transform / henshin into something. A TV show of ranger thingy. The idea was started by an Encrypten relative, hence thick use of Encryptium Arts.
+
+- Suwek Ati (lit. Heart Rip)
+  - 6⭐ FREE
+    - Complete first part of main story about Artsforming Community
+  - Female
+  - Thyren: 🐀
+  - Heart Organ
+    - 1🫀
+    - Active
+    - Brave
+  - Prompts
+    - Form
+      - Casual
+      - Combat Suit
+        - Zentai
+        - Red
+        - Activation
+          - *Rip your heart organ off your chest*
+          - It will *pull chest bone and reveal heart organ*
+          - then do the cool henshin thingy.
+    - Body Spec
+    - Extra
+      - Red hero
 
 ## Company notes
 
