@@ -587,7 +587,38 @@ Basically heroes who transform / henshin into something. A TV show of ranger thi
       - Is Chauffeur for this faction. Quite skilled drifter
       - Drifting enthusiast
       - The key fob can be used to summon Encryptium Arts based car that allows transportation and protection to all faction members.
-        
+- Gencet (lit. Pressure)
+  - 6⭐
+  - Female
+  - Thyren: 🐕
+  - Heart Organ
+    - 1🫀
+    - Lazy
+    - Coward
+  - Prompts
+    - Form
+      - Casual
+      - Combat Suit
+        - Green
+        - Inspire from Pacemaker
+    - Body Specs
+    - Extra
+- Pegang (lit. Tactile)
+  - 6⭐
+  - Female
+  - Thyren: 🦈
+  - Heart Organ
+    - 1🫀
+    - Active
+    - Brave
+  - Prompts
+    - Form
+      - Casual
+      - Combat Suit
+        - Black
+        - Inspire from Vibrator
+    - Body Specs
+    - Extra
 
 ## Company notes
 
