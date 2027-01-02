@@ -601,6 +601,9 @@ Basically heroes who transform / henshin into something. A TV show of ranger thi
       - Combat Suit
         - Green
         - Inspire from Pacemaker
+        - Activation
+          - take this portable ECG
+          - turn on and cool henshin deploys cables which pad ending paste around your chest in accordance of lead placement of ECG & Transcutaneous pacer.
     - Body Specs
     - Extra
 - Pegang (lit. Tactile)
@@ -617,6 +620,9 @@ Basically heroes who transform / henshin into something. A TV show of ranger thi
       - Combat Suit
         - Black
         - Inspire from Vibrator
+        - Activation
+          - This remote is your charm. Turn on to cool henshin now
+          - Belts you various *toys*
     - Body Specs
     - Extra
 
