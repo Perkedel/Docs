@@ -3,7 +3,7 @@
 ## Compositions
 
 - Gacha
-  - Rarity
+  - Rarity (& equivalence of hype against most other gacha games (also pre-Endfield New Paradigms))
     - 4⭐ `B`
     - 5⭐ `A`
     - 6⭐ `S`
