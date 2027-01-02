@@ -493,7 +493,9 @@ Basically heroes who transform / henshin into something. A TV show of ranger thi
     - Form
       - Casual
       - Combat Suit
+        - Basically, Artsformer combat suits comprises these, all suit so, and each have differences..
         - Zentai
+        - Glossy-most
         - Red
         - Activation
           - *Rip your heart organ off your chest*
@@ -502,6 +504,90 @@ Basically heroes who transform / henshin into something. A TV show of ranger thi
     - Body Spec
     - Extra
       - Red hero
+- Seré Wangi (lit. Scentful Lemongrass)
+  - 5⭐
+  - Female
+  - Thyren: 🐇
+  - Heart Organ
+    - 1🫀
+    - Lazy
+    - Brave
+  - Prompts
+    - Form
+      - Casual
+      - Combat Suit
+        - Yellow
+        - Activation
+          - take out this cylinder tube
+          - twist it.
+          - It will emit lemongrass
+          - and do the cool henshin thingy.
+    - Body Specs
+      - Like most rabbit thyrens, has tendency of tachycardia
+    - Extra
+      - Yellow hero
+      - Formerly inspired from *Popper smell to increase HR*, but brand reitterated multiple times until appropriate for obvious reason
+        - Drugs even play is forbidden. You could unwantedly encourage such play if you're reckless.
+        - If you got no idea, lemme recite, you smell that for surprisingly adrenaline 💓💓💓 sensation instant and fast.
+        - And that's where it literally looks like it conspicuously.
+- Napas Sitik (lit. Lack of Breath)
+  - 6⭐ Limited
+  - Female
+  - Thyren: 🐬
+  - Heart Organ
+    - 1🫀
+    - Active
+    - Coward
+  - Prompts
+    - Form
+      - Casual
+      - Combat Suit
+        - Blue
+        - Activation
+          - Take this breather masker
+          - Attach to nose and mouth
+          - Turn on
+          - Enjoy cool henshin with Vacuum Bed hologramming
+    - Body Specs
+    - Extra
+      - Blue Hero
+      - Vacuum bed
+      - anything breathhold
+      - *Missisipi* counter
+- Nongkati (lit. Sticking it)
+  - 6⭐
+  - Female
+  - Kobold
+  - Heart Organ
+    - 1🫀
+    - Lazy
+    - Coward
+  - Prompts
+    - Form
+      - Casual
+      - Combat Suit
+        - White
+        - Activation
+          - Take this car key fob
+          - Press `Unlock doors` & then hold `Ignition` like you are starting car remotely
+          - cool henshin thing based on electric vehicle racing
+    - Body Specs
+      - Symetrical horns
+      - base diameter 80%
+      - horn curves
+        - Back 35°
+        - outward side 39°
+      - horn twirls back 1x
+      - desharpened tip
+    - Extra
+      - White Hero like pearl glisten.
+      - We do not need `needling heart` anymore, since we already have Needles car brand, which Stork satirically inspired from said needling heart fetish
+        - fun fact many people have died rupturing their own hearts, already. That's why
+        - And Stork personally thought directly driving vehicle is equivallent fool of this fetish.
+      - Is Chauffeur for this faction. Quite skilled drifter
+      - Drifting enthusiast
+      - The key fob can be used to summon Encryptium Arts based car that allows transportation and protection to all faction members.
+        
 
 ## Company notes
 
